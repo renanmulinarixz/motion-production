@@ -15,6 +15,10 @@ O processo liga intenção, composição, movimento e entrega. Serve a identidad
 
 A melhoria do Astra vem desse processo, dos exemplos, dos critérios de revisão e dos recursos executáveis que a skill fornece. As capacidades de cada editor ou serviço são verificadas durante a tarefa.
 
+## Shorts narrados
+
+A mesma skill recebe pedidos de pauta, roteiro, animação e revisão de Shorts com locução. Astra dirige e implementa o movimento. Higgsfield pode fornecer os recursos gráficos. Com um roteiro aprovado, a produção parte da voz, testa a cena principal e entrega a animação com áudio e fonte editável. [Fluxo de produção e exemplo de montagem](skills/motion-production/references/shorts-narrados.md)
+
 ## A rota acompanha o projeto
 
 | Necessidade | Rota a considerar quando disponível |
