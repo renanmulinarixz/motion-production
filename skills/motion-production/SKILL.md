@@ -1,11 +1,15 @@
 ---
 name: motion-production
-description: Criar, revisar e exportar motions com Astra, adaptando direção visual, animação e implementação às ferramentas disponíveis. Usar para logos, tipografia, produto, interfaces, dados e peças narrativas, de qualquer marca ou tema.
+description: Criar, revisar e exportar motions com Astra, adaptando direção visual, animação e implementação às ferramentas disponíveis. Usar para logos, tipografia, produto, interfaces, dados, peças narrativas e Shorts animados com locução, de qualquer marca ou tema.
 ---
 
 # Motion Production
 
 Transformar um briefing em motion com direção, continuidade e entrega verificável. Adaptar linguagem, público, marca, duração, formato, som e ferramentas ao projeto. Usar o acervo como repertório; BeSafe é um caso de origem, não o escopo da skill.
+
+## Shorts narrados
+
+Para criar ou revisar um Short com roteiro, voz e animação editável, usar [produção de Shorts narrados](references/shorts-narrados.md). Entrar pela pauta, pelo roteiro aprovado ou pelo plano que precisa de correção. Astra dirige e anima por código; na rota com Higgsfield, os modelos geram os recursos gráficos. O guia cobre o sincronismo com a voz e a montagem do arquivo final com áudio.
 
 ## Dirigir e produzir
 
