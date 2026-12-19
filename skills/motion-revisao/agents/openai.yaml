@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisão e entrega"
+  short_description: "Cheque o filme, a galeria e os arquivos finais"
+  default_prompt: "Use $motion-revisao para revisar o MP4 no celular, localizar defeitos por tempo e conferir o pacote final."

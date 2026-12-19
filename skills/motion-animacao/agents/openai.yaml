@@ -1,0 +1,4 @@
+interface:
+  display_name: "Câmera e animação"
+  short_description: "Anime cada gesto e enquadre o que a voz indica"
+  default_prompt: "Use $motion-animacao para construir uma cena com profundidade e sincronizar câmera, gestos e legendas às falas."

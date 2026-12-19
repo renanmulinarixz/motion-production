@@ -1,89 +1,65 @@
-# Motion Production
+# Motion Production 2.0
 
-Uma skill para o Astra dirigir, construir e revisar motions de diferentes estilos com as ferramentas realmente disponíveis no ambiente.
+Uma skill para dirigir curtas educativos de um minuto, desde a escolha da pergunta até o MP4 vertical. A câmera acompanha o que a voz está explicando. Quando o público precisa ver a dobra de uma junta de ponte, por exemplo, a cena sai da pista, vai ao perfil da borracha e volta para o pneu atravessando a emenda.
 
-O processo liga intenção, composição, movimento e entrega. Serve a identidades de marca, logos, tipografia cinética, vídeos de produto, demonstrações de interfaces, visualização de dados, peças editoriais e educativas. A marca, o assunto, a duração, a voz e a ferramenta são definidos pelo projeto.
+## Comece por aqui
 
-## O que o Astra passa a fazer
+Abra a [skill principal](skills/motion-production/SKILL.md). Ela coordena os canais, as versões e o orçamento. É possível executar as etapas em sequência ou distribuir episódios entre agentes.
 
-1. Interpretar o briefing e escolher uma linguagem visual apropriada ao público e à finalidade.
-2. Transformar referências em decisões de ritmo, geometria, hierarquia e continuidade.
-3. Verificar ferramentas, acesso, formatos e dependências antes de escolher a implementação.
-4. Planejar os estados importantes e a ligação entre eles; construir um animatic antes de investir no acabamento.
-5. Implementar e revisar mantendo os elementos, textos e decisões aprovados.
-6. Conferir o arquivo exportado e entregar a mídia, a fonte editável e os limites reais da execução.
+> Use $motion-production e divida o lote entre os dots. Faça três vídeos de 60 segundos sobre construções que vejo na rua. Escolha perguntas com mecanismos diferentes. Confira as fontes, anime o detalhe citado em cada fala e entregue a galeria com legendas. Deixe a voz para depois.
 
-A melhoria do Astra vem desse processo, dos exemplos, dos critérios de revisão e dos recursos executáveis que a skill fornece. As capacidades de cada editor ou serviço são verificadas durante a tarefa.
+> Agora duble as matrizes aprovadas. Compare duas vozes em português brasileiro no mesmo trecho e preserve os vídeos originais. Use as gravações disponíveis no projeto.
 
-## Shorts narrados
+## Equipe
 
-A mesma skill recebe pedidos de pauta, roteiro, animação e revisão de Shorts com locução. Astra dirige e implementa o movimento. Higgsfield pode fornecer os recursos gráficos. Com um roteiro aprovado, a produção parte da voz, testa a cena principal e entrega a animação com áudio e fonte editável. [Fluxo de produção e exemplo de montagem](skills/motion-production/references/shorts-narrados.md)
-
-## A rota acompanha o projeto
-
-| Necessidade | Rota a considerar quando disponível |
+| Skill | Responsabilidade |
 | --- | --- |
-| Tipografia, UI, gráficos e timings exatos | HTML/Canvas/SVG, Remotion ou editor com camadas |
-| Composição e animação editáveis em Adobe | After Effects; Premiere para montagem, áudio e legendas |
-| Objetos 3D, materiais, câmera e luz | Blender ou outro ambiente 3D acessível |
-| Quadros de estilo e preparação de assets | Ferramentas de design ou geração autorizadas |
-| Texturas, personagens e trechos orgânicos | Geração de imagens/vídeos integrada a uma composição controlada |
-| Um pedido explícito de ferramenta | Preservar a escolha e conferir suas capacidades atuais |
+| [motion-production](skills/motion-production/SKILL.md) | Dirigir a série, distribuir arquivos, aprovar provas, integrar som e imagem e entregar |
+| [motion-roteiro](skills/motion-roteiro/SKILL.md) | Pesquisar, testar três ganchos, escrever falas e definir a prova visual |
+| [motion-animacao](skills/motion-animacao/SKILL.md) | Animar objetos e personagens e levar a câmera à peça ou a quem fala |
+| [motion-voz](skills/motion-voz/SKILL.md) | Selecionar voz, conferir pronúncias, montar narração e refrões |
+| [motion-revisao](skills/motion-revisao/SKILL.md) | Conferir o conteúdo e o arquivo final, revisar a galeria e o pacote |
 
-A tabela orienta decisões; não declara essas ferramentas instaladas ou conectadas. Uma rota pode combinar ferramentas, com responsabilidades e arquivos de passagem definidos.
+Os [sete perfis de agentes](.codex/agents) incluem um responsável por canal, um pela voz e um pela revisão. O [caderno de direção](skills/motion-production/references/dots.md) traz ordens prontas para delegar, limites de edição e critérios de retorno. A direção central é a skill principal.
 
-## Uso
+| Canal | Pergunta típica | Linguagem |
+| --- | --- | --- |
+| Obras por dentro | Como essa peça chegou lá em cima? | 3D Map, maquete urbana e corte |
+| Fábrica em miniatura | De onde saiu a rosca do parafuso? | Battle 3D, máquinas e transformação da matéria |
+| Química à vista | Por que a tinta se separou em várias cores? | Sketchbook, controle e ampliação |
+| Oficina do Universo | Como uma sonda descobre para onde está apontada? | Glossy Space, luz e perspectiva |
+| Minuto do Téo | Qual altura entra na área do triângulo? | Professor 2D em cenário 3D, desafio e refrão |
 
-Consulte o [atlas visual comentado](skills/motion-production/references/atlas-visual/README.md) para escolher uma referência de abertura, logotipo, gesto de interface ou transição. Cada ficha reúne uma amostra visual, a fonte e uma maneira de aplicar o mecanismo em outra peça.
-
-```text
-Use $motion-production para criar uma vinheta de uma marca de café.
-Quero formas orgânicas, lettering legível e um loop de 6 segundos.
-Escolha a implementação pelas ferramentas disponíveis e entregue a fonte editável.
-```
-
-```text
-Use $motion-production para um vídeo vertical de lançamento de aplicativo.
-Preserve os textos aprovados e faça a navegação conduzir as transições.
-```
-
-```text
-Use $motion-production para melhorar este motion existente.
-Observe o resultado, identifique os problemas de ritmo e continuidade
-e altere somente as propriedades necessárias.
-```
+Consulte o [guia de canais](skills/motion-production/references/canais.md), a [lista inicial de pautas](skills/motion-production/assets/pautas.csv), a [direção de câmera](skills/motion-production/references/direcao.md) e o [guia de voz](skills/motion-production/references/voz.md).
 
 ## Instalação
 
-No Codex, peça ao `$skill-installer` para instalar:
+Copie as cinco pastas dentro de `skills/` para o diretório de skills do seu ambiente. No Codex, uma opção por projeto é `.agents/skills/`. Para uma instalação mínima, copie só `motion-production/` inteira, incluindo referências, scripts e exemplo. Preserve versões locais alteradas antes de substituir a versão anterior.
 
-```text
-https://github.com/renanmulinarixz/motion-production/tree/main/skills/motion-production
+Para usar perfis de subagentes no Codex, mantenha os arquivos TOML em `.codex/agents/` na raiz do projeto. Em outros ambientes use as instruções do caderno de direção. Os perfis não iniciam trabalhos sozinhos. Consulte as instruções de [skills](https://developers.openai.com/codex/skills/) e [subagentes](https://developers.openai.com/codex/subagents/) do Codex.
+
+## Renderize o primeiro minuto
+
+O [passo a passo executável](skills/motion-production/references/producao.md) usa Node.js, Playwright, Three.js, Python e FFmpeg. Inclui o [exemplo dos oito cubos](skills/motion-production/assets/exemplo) para testar a cadeia de produção sem usar créditos. Com os requisitos instalados, na raiz do clone, rode em uma pasta de saída nova.
+
+```sh
+node skills/motion-production/scripts/render.cjs skills/motion-production/assets/exemplo trabalho/v01 --prova
+node skills/motion-production/scripts/render.cjs skills/motion-production/assets/exemplo trabalho/v01 --video
+python skills/motion-production/scripts/conferir.py trabalho/v01/silencioso.mp4
+python skills/motion-production/scripts/galeria.py --previa sessao-v01 trabalho/v01
 ```
 
-A skill também pode ser copiada integralmente para o diretório de skills reconhecido pelo agente. O repositório contém `plugin.json` e a estrutura `skills/motion-production/SKILL.md`; a distribuição no GitHub não implica publicação em um diretório oficial de plugins.
+A prova tem 20 imagens. A exportação gera MP4 de 1080 × 1920 a 24 fps com legendas visíveis, SRT e tempos editáveis. O montador de voz recebe gravações e mantém a matriz silenciosa. A galeria local inclui capítulos, capas e um ZIP. O uso de Higgsfield é opcional e depende de conexão, autorização e saldo no projeto. A distribuição não contém contas, vozes privadas, personagens de produção nem episódios de terceiros.
 
-## Repertório incluído
+## Verificação
 
-- Vinte receitas de efeitos e uma análise por fases de oito referências de logos e elementos.
-- Catálogo offline com oito folhas de contato e 2.102 frames consultáveis, com PTS, origem e limites da análise.
-- Modelo de continuidade de 20 s/600 frames, com vídeo próprio e fonte Canvas editável.
-- Referências de outros nichos, com distinção entre frame observado, processo documentado e análise automática.
-- Contrato de produção neutro, três briefings de exemplo, verificador de contratos e diagnóstico local de capacidades.
-- Renderizadores locais Chromium/FFmpeg e Canvas/Skia para fontes compatíveis.
+```sh
+node --test tests/relogio.test.cjs
+python tests/pacote.py
+```
 
-Na pasta da skill, execute `python scripts/prepare_reference_frames.py` e abra `assets/pinterest-logos/index.html`. Para materializar os frames do modelo próprio, use `python scripts/prepare_reference_frames.py --source model` com FFmpeg disponível.
+O primeiro teste verifica duração, pausas, timestamps e erros de marcação. O segundo confere a estrutura da distribuição, os links internos, o exemplo e os sete perfis. Complete a revisão assistindo ao MP4 final no formato de celular.
 
-Os scripts de renderização exportam vídeo sem áudio. A produção de uma peça narrada inclui síntese ou gravação, sincronização e mixagem conforme o projeto. Os recursos locais têm dependências explícitas; a skill não instala nem autentica editores por conta própria.
+## Créditos
 
-## Escopos independentes
-
-`motion-production` cuida da criação de motion e da adaptação ao ambiente. O repertório foi desenvolvido inicialmente em trabalhos BeSafe; esses trabalhos agora são [exemplos de projeto](skills/motion-production/references/project-examples.md). Sua paleta, tema, duração e voz não são padrões universais.
-
-A skill [higgsfield-media-production](https://github.com/renanmulinarixz/higgsfield-media-production) cuida do uso da plataforma Higgsfield, incluindo seleção de modelos, benefícios, custos, execução e recuperação de gerações. Ela pode colaborar com um projeto de motion quando essa rota for escolhida.
-
-## Verificação e direitos
-
-Leia [validação e limites](skills/motion-production/references/validation.md) para o alcance dos testes e inspeções. Disponibilizar todos os frames não significa que cada frame tenha recebido análise visual individual.
-
-Código e textos próprios sob MIT. Imagens externas e marcas mantêm os direitos de seus titulares, identificados nos registros de origem e no [aviso do acervo](skills/motion-production/assets/pinterest-logos/NOTICE.md). Use mecanismos como referência e ativos próprios ou autorizados na produção.
+A organização de pauta e a divisão entre recursos gerados e animação por código têm como referência os métodos Faceless Shorts Scriptwriter e Higgsfield Code Video Pipeline V2, de [@adilinthewildtempo](https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-viral-faceless-shorts-using-claude-code). O código, a direção por canais e o exemplo desta versão estão no repositório sob [licença MIT](LICENSE).

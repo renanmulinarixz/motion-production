@@ -1,0 +1,9 @@
+canal;objeto;pergunta;busca_pt;busca_en;acao_que_prova;fonte;estado
+Obras por dentro;estaca;Como fazem uma coluna de concreto dentro da terra?;estaca hélice contínua concretagem;continuous flight auger pile;elevar o trado em corte enquanto o concreto ocupa o espaço;;apurar
+Obras por dentro;prédio;Como tiram a grua da cobertura depois da obra?;desmontagem grua de cobertura;rooftop crane dismantling;mostrar qual equipamento retira cada peça;;apurar
+Obras por dentro;rua;Como trocam um tubo sem abrir a rua inteira?;substituição de redes sem vala;trenchless pipe replacement;seguir ferramenta entre dois poços;;apurar
+Obras por dentro;ponte;Quem segura o trecho antes de as duas metades se encontrarem?;balanços sucessivos aduelas;balanced cantilever bridge;acompanhar um par de segmentos e o fechamento;;apurar
+Fábrica em miniatura;parafuso;Onde estava o metal que virou a rosca?;laminação de rosca;thread rolling dies;seguir a deformação do mesmo material;;apurar
+Química à vista;tinta;Por que um ponto preto virou várias cores?;cromatografia de papel;paper chromatography ink;comparar o avanço das manchas;;apurar
+Oficina do Universo;sonda;Como uma sonda se orienta sem enxergar a Terra?;sensor estelar de atitude;star tracker attitude determination;comparar padrão observado ao catálogo;;apurar
+Minuto do Téo;ângulo;Qual altura entra na conta do triângulo inclinado?;altura perpendicular triângulo;triangle perpendicular height;deslizar o vértice e conservar a distância à base;;apurar

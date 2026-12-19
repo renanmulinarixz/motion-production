@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voz e sincronização"
+  short_description: "Escolha vozes em PT-BR e ajuste falas e refrões"
+  default_prompt: "Use $motion-voz para comparar amostras em português, conferir custos e sincronizar uma narração ao vídeo."

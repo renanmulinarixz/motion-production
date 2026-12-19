@@ -1,4 +1,4 @@
 interface:
-  display_name: "Motion Production"
-  short_description: "Motion diverso com Astra e ferramentas disponíveis"
-  default_prompt: "Use $motion-production para criar ou revisar este motion, escolhendo a linguagem visual e a implementação conforme o briefing e as ferramentas disponíveis."
+  display_name: "Produção de curtas animados"
+  short_description: "Dirija a equipe da pauta ao MP4 revisado"
+  default_prompt: "Crie um lote de curtas educativos verticais com $motion-production. Coordene os dots, faça as provas e entregue os vídeos e os editáveis."

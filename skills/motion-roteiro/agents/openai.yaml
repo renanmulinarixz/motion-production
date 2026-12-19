@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pautas e roteiros"
+  short_description: "Transforme uma pergunta em dez ações visíveis"
+  default_prompt: "Use $motion-roteiro para pesquisar uma pauta, testar três ganchos e escrever falas, ações e fontes verificáveis."

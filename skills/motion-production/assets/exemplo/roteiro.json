@@ -1,0 +1,51 @@
+{
+  "nome": "Oito cubos",
+  "titulo": "Dobrei cada aresta. Quantos cubos cabem agora?",
+  "frases": [
+    "Dobrei a altura, a largura|e a profundidade.|Cabem dois cubos?",
+    "Vamos testar.|Este cubinho é a medida.|Cada lado vale um.",
+    "Encosta outro aqui.|Na frente, agora,|cabem dois.",
+    "Falta o fundo.|Mais dois vão lá atrás.|Olha de cima.",
+    "Duas fileiras de dois.|Já deu quatro|só no primeiro andar.",
+    "E a altura?|Falta uma camada|igualzinha à de baixo.",
+    "Um, dois...|três, quatro.|Olha os dois andares.",
+    "Dois de largura,|dois de profundidade,|duas camadas.",
+    "Duas vezes duas|vezes duas.|Oito cubinhos!",
+    "O lado dobrou.|O volume ficou oito vezes maior.|E se o lado triplicar?"
+  ],
+  "capitulos": [
+    "O palpite",
+    "A unidade",
+    "Largura",
+    "Profundidade",
+    "Base",
+    "Altura",
+    "Empilhamento",
+    "As três medidas",
+    "A conta",
+    "O desafio"
+  ],
+  "movimento": "A câmera abre para contar a base, desce ao lado da segunda camada e gira até o ângulo inicial.",
+  "fonte": "Demonstração por contagem de cubos unitários. V = lado × lado × lado.",
+  "nota": "Cada cubo representa uma unidade de volume. A separação entre peças serve só para contar. Com aresta triplicada cabem 27 unidades.",
+  "tempos": {
+    "1": [
+      0,
+      49,
+      83,
+      118
+    ],
+    "7": [
+      0,
+      44,
+      90,
+      139
+    ],
+    "10": [
+      0,
+      38,
+      110,
+      167
+    ]
+  }
+}
